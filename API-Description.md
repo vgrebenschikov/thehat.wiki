@@ -21,9 +21,9 @@ Legend:
 
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
-| setname    | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name<br>(move to login phase?) |
-| newgame    | S → U  | {<br>  "id": "gameID",<br>  "numwords": 10 <br>}     | Greeting on first game connection |
-| setwords   | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
+| name       | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name<br>(move to login phase?) |
+| game       | S → U  | {<br>  "id": "gameID",<br>  "numwords": 10 <br>}     | Greeting on first game connection |
+| words      | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
 | prepare    | S → U  | {<br>  "players": [ "nm1", "nm2", ... ]<br>}  |  All players ready,<br>sit in specified order |
 | play       | U → S  | { }                                       | Start Game |
 | round      | S → U  | { "round": 1 }                            | Send to all on round begin |
