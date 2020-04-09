@@ -19,13 +19,13 @@ E - User who explains
 S - Server
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
-| setname    | U → S  | { "name": "user-name" }                   | Set player name (move to login phase?) |
-| newgame    | S → U  | { "id": "<game-id>", "numwords": 10 }     | Greeting on first game connection |
-| setwords   | U → S  | { "words": [ "w1", "w2" }                 | Set player words for the game |
-| all_ready  | S → U  | { "players": [ "name1", "name2", ... ] }  |  All players ready, sit in specified order |
+| setname    | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name (move to login phase?) |
+| newgame    | S → U  | {<br>  "id": "gameID",<br>  "numwords": 10 <br>}     | Greeting on first game connection |
+| setwords   | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
+| all_ready  | S → U  | {<br>  "players": [ "name1", "name2", ... ]<br>}  |  All players ready, sit in specified order |
 | turn       | S → U  | { "turn": 1 }                             | Send to all on turn begin |
-| round      | S → U  | { "round": 3, "explains": "name1", "guess": "name2" } | Round N in turn, Who explains and who guess |
-| ready      | GE → S | { }                                      | I am ready to guess/explain |
+| round      | S → U  | {<br>  "round": 3,<br>  "explains": "name1",<br>  "guess": "name2"<br>} | Round N in turn, Who explains and who guess |
+| ready      | GE → S | { }                                       | I am ready to guess/explain |
 | start      | S → U  | { }                                       | Timer started |
 | start      | S → E  | { word: "firstword" }                     | Timer started, explain word X |
 | start      | S → G  | { guess: true }                           | Timer started, guess word |
