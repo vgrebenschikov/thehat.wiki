@@ -13,10 +13,12 @@
 * **UPGRADE /ws** - entry-point for websocket 
 
 # Web-socket messages
-U - User (all users)
-G - User who guess
-E - User who explains
-S - Server
+Legend:
+* **U** - User (all users)
+* **G** - User who guess
+* **E** - User who explains
+* **S** - Server
+
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
 | setname    | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name<br>(move to login phase?) |
