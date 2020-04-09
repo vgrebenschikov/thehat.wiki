@@ -32,5 +32,5 @@ S - Server
 | guessed    | G → S  | { right: true }                           | Word was guessed right or not | 
 | explained  | S → U  | { word: "explained-word" }                | Word was explained right | 
 | missed     | S → U  | { }                                       | Word was explained wrong | 
-| stop       | S → U  | { }                                       | Time is out,<br>one guessed command expected after stop |
+| stop       | S → U  | { }                                       | Time is out,one guessed <br>command expected after stop |
 
