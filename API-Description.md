@@ -36,3 +36,4 @@ Legend:
 | missed     | S → U  | { }                                       | Word was explained wrong | 
 | stop       | S → U  | { }                                       | Time is out,one guessed <br>command expected after stop |
 | finish     | S → U  | { "results": ...see below... }            | Game is over, results below |
+| error      | S → U  | { "error: "id", "message": "xxx" }        | Something went wrong |
