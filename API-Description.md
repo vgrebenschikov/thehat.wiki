@@ -24,7 +24,7 @@ Legend:
 | setname    | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name<br>(move to login phase?) |
 | newgame    | S → U  | {<br>  "id": "gameID",<br>  "numwords": 10 <br>}     | Greeting on first game connection |
 | setwords   | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
-| all_ready  | S → U  | {<br>  "players": [ "nm1", "nm2", ... ]<br>}  |  All players ready,<br>sit in specified order |
+| prepare    | S → U  | {<br>  "players": [ "nm1", "nm2", ... ]<br>}  |  All players ready,<br>sit in specified order |
 | turn       | S → U  | { "turn": 1 }                             | Send to all on turn begin |
 | round      | S → U  | {<br>  "round": 3,<br>  "explains": "name1",<br>  "guess": "name2"<br>} | Round N in turn,<br>Who explains and who guess |
 | ready      | GE → S | { }                                       | I am ready to guess/explain |
