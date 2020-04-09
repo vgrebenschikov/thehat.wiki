@@ -13,12 +13,24 @@
 * **UPGRADE /ws** - entry-point for websocket 
 
 # Web-socket messages
-| Command       | Direction      | Message                     | Comment |
-| ------------- | -------------- | --------------------------- | -------------------
-| setname       | User → Server | `{ "name": "user-name" }`   | Set player name (move to login phase?) |
-| newgame       | Server → User | `{ "id": "<game-id>", "numwords": 10 }` | Greeting on first game connection |
-| setwords      | User → Server | `{ "words": [ "w1", "w2" }` | Set player words for the game |
-| players_ready | Server → User | `{ "players": [ "name1", "name2", ... ] }` |  All players ready, sit in specified order |
-| turn          | Server → User | `{ "turn": 1 } | Send to all on turn begin |
-| round         | Server → User | `{ "round": 3, "explains": "name1", "guess": "name2" }` | Round N in turn, Who explains and who guess |
+U - User (all users)
+G - User who guess
+E - User who explains
+S - Server
+| Command    | Dir.   | Message                                   | Comment |
+| ---------- | ------ | ----------------------------------------- | -------------------
+| setname    | U → S  | { "name": "user-name" }                   | Set player name (move to login phase?) |
+| newgame    | S → U  | { "id": "<game-id>", "numwords": 10 }     | Greeting on first game connection |
+| setwords   | U → S  | { "words": [ "w1", "w2" }                 | Set player words for the game |
+| all_ready  | S → U  | { "players": [ "name1", "name2", ... ] }  |  All players ready, sit in specified order |
+| turn       | S → U  | { "turn": 1 }                             | Send to all on turn begin |
+| round      | S → U  | { "round": 3, "explains": "name1", "guess": "name2" } | Round N in turn, Who explains and who guess |
+| ready      | GE → S | { }                                      | I am ready to guess/explain |
+| start      | S → U  | { }                                       | Timer started |
+| start      | S → E  | { word: "firstword" }                     | Timer started, explain word X |
+| start      | S → G  | { guess: true }                           | Timer started, guess word |
+| guessed    | G → S  | { right: true }                           | Word was guessed right or not | 
+| explained  | S → U  | { word: "explained-word" }                | Word was explained right | 
+| missed     | S → U  | { }                                       | Word was explained wrong | 
+| stop       | S → U  | { }                                       | Time is out, one guessed command expected after stop |
 
