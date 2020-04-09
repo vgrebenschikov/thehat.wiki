@@ -30,9 +30,8 @@ Legend:
 | turn       | S → U  | {<br>  "turn": 3,<br>  "explain": "name1",<br>  "guess": "name2"<br>} | Turn N in round,<br>Who explains and who guess |
 | ready      | GE → S | { }                                       | I am ready to guess/explain |
 | start      | S → U  | { }                                       | Timer started |
-| start      | S → E  | { word: "firstword" }                     | Timer started, explain word X |
-| start      | S → G  | { guess: true }                           | Timer started, guess word |
-| guessed    | G → S  | { right: true }                           | Word was guessed right or not | 
+| next       | S → E  | { word: "word" }                          | Next word |
+| guessed    | G → S  | { guessed: true }                         | Word was guessed right or not | 
 | explained  | S → U  | { word: "explained-word" }                | Word was explained right | 
 | missed     | S → U  | { }                                       | Word was explained wrong | 
 | stop       | S → U  | { }                                       | Time is out,one guessed <br>command expected after stop |
