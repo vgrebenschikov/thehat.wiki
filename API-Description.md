@@ -26,8 +26,8 @@ Legend:
 | setwords   | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
 | prepare    | S → U  | {<br>  "players": [ "nm1", "nm2", ... ]<br>}  |  All players ready,<br>sit in specified order |
 | play       | U → S  | { }                                       | Start Game |
-| turn       | S → U  | { "turn": 1 }                             | Send to all on turn begin |
-| round      | S → U  | {<br>  "round": 3,<br>  "explains": "name1",<br>  "guess": "name2"<br>} | Round N in turn,<br>Who explains and who guess |
+| round      | S → U  | { "round": 1 }                            | Send to all on round begin |
+| turn       | S → U  | {<br>  "turn": 3,<br>  "explains": "name1",<br>  "guess": "name2"<br>} | Turn N in round,<br>Who explains and who guess |
 | ready      | GE → S | { }                                       | I am ready to guess/explain |
 | start      | S → U  | { }                                       | Timer started |
 | start      | S → E  | { word: "firstword" }                     | Timer started, explain word X |
