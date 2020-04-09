@@ -19,12 +19,12 @@ E - User who explains
 S - Server
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
-| setname    | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name (move to login phase?) |
+| setname    | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name<br>(move to login phase?) |
 | newgame    | S → U  | {<br>  "id": "gameID",<br>  "numwords": 10 <br>}     | Greeting on first game connection |
 | setwords   | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
-| all_ready  | S → U  | {<br>  "players": [ "name1", "name2", ... ]<br>}  |  All players ready, sit in specified order |
+| all_ready  | S → U  | {<br>  "players": [ "nm1", "nm2", ... ]<br>}  |  All players ready,<br>sit in specified order |
 | turn       | S → U  | { "turn": 1 }                             | Send to all on turn begin |
-| round      | S → U  | {<br>  "round": 3,<br>  "explains": "name1",<br>  "guess": "name2"<br>} | Round N in turn, Who explains and who guess |
+| round      | S → U  | {<br>  "round": 3,<br>  "explains": "name1",<br>  "guess": "name2"<br>} | Round N in turn,<br>Who explains and who guess |
 | ready      | GE → S | { }                                       | I am ready to guess/explain |
 | start      | S → U  | { }                                       | Timer started |
 | start      | S → E  | { word: "firstword" }                     | Timer started, explain word X |
@@ -32,5 +32,5 @@ S - Server
 | guessed    | G → S  | { right: true }                           | Word was guessed right or not | 
 | explained  | S → U  | { word: "explained-word" }                | Word was explained right | 
 | missed     | S → U  | { }                                       | Word was explained wrong | 
-| stop       | S → U  | { }                                       | Time is out, one guessed command expected after stop |
+| stop       | S → U  | { }                                       | Time is out,<br>one guessed command expected after stop |
 
