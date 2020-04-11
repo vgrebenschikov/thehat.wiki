@@ -4,3 +4,5 @@ Idea is simple - single server controlling number of clients connected to the sa
 Pet project for children.
 
 [[API Description]]
+
+[[States]]
