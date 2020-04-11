@@ -26,6 +26,7 @@ Legend:
 | words      | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
 | prepare    | S → U  | {<br>  "players": [ "nm1", "nm2", ... ]<br>}  |  On any player ready,<br>send all players to all |
 | play       | U → S  | { }                                       | Start Game |
+| wait       | S → U  | { }                                       | Not all players ready |
 | tour       | S → U  | { "tour": 1 }                             | Send to all on tour begin |
 | turn       | S → U  | {<br>  "turn": 3,<br>  "explain": "name1",<br>  "guess": "name2"<br>} | Turn N in tour,<br>Who explains and who guess |
 | ready      | GE → S | { }                                       | I am ready to guess/explain |
