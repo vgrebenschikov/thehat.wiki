@@ -1,6 +1,9 @@
 # HatGame
 * ST_CONFIG - Game doesn't start. Players log in.
 * ST_PLAY - Game started.
+* ST_TURNSTART -  Explainer/guesser selected, waiting for them to be ready. 
+* ST_TURN - Timer is running!
+* ST_AFTERTURN - Time us up, prepare for next turn.
 * ST_FINISH - Game finished.
 
 
