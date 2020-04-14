@@ -8,11 +8,11 @@
 
 
 # Player
-* ST_UNKNOWN - Player unknown (haven't logged in yet).
-* ST_WORDS - Enter words.
-* ST_READY - In play, just look, wait it's turn.
-* ST_EXPLAIN - Explain word.
-* ST_PREPARE_EXPLAIN - Preparing for explain. Not ready yet.
-* ST_GUESS - Guess word.
-* ST_PREPARE_GUESS - Preparing for guess. Not ready yet.
-* ST_FINISH - Game finished.
+* **ST_UNKNOWN** - Player unknown (haven't logged in yet).
+* **ST_WORDS** - Waiting for words from player.
+* **ST_WAIT** - Player waiting for his move.
+* **ST_BEGIN** - Begin of turn, player selected in pair.
+* **ST_READY** - Player ready to start turn.
+* **ST_PLAY** - Playing (timer runs).
+* **ST_LAST_ANSWER** - Waiting for last explanation results (time is out).
+* **ST_FINISH** - Finishing turn.
