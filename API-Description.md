@@ -35,6 +35,6 @@ Legend:
 | guessed    | G → S  | { guessed: true }                         | Word was guessed right or not | 
 | explained  | S → U  | { word: "explained-word" }                | Word was explained right | 
 | missed     | S → U  | { }                                       | Word was explained wrong | 
-| stop       | S → U  | { }                                       | Time is out,one guessed <br>command expected after stop |
+| stop       | S → U  | { "reason": "timer" }                     | Turn stop, reason timer or empty<br>one more guessed after timeout |
 | finish     | S → U  | { "results": ...see below... }            | Game is over, results below |
 | error      | S → U  | { "error: "id", "message": "xxx" }        | Something went wrong |
