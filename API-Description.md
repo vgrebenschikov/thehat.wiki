@@ -38,3 +38,4 @@ Legend:
 | stop       | S → U  | { "reason": "timer" }                     | Turn stop, reason timer or empty<br>one more guessed after timeout |
 | finish     | S → U  | { "results": ...see below... }            | Game is over, results below |
 | error      | S → U  | { "error: "id", "message": "xxx" }        | Something went wrong |
+| setup      | U → S  | { "numwords": 5, "timer": 15 }            | Setup HatGame parameters |
