@@ -4,11 +4,26 @@
 
 # http requests
 * **POST /games** - form submitted here, data:
-<br>
-`{ "name": "Secret Tea", "numwords": 6, "timer": 20 }`
-<br>response:
-<br>
-`{ "id": "ccf5ab95-99c5-485d-bb91-b65d25799fe1", "name": "Secret Tea", "numwords": 6, "timer": 20, "state": "setup" }`
+
+```javascript
+{ 
+  "name": "Secret Tea", 
+  "numwords": 6, 
+  "timer": 20 
+}
+```
+
+response:
+
+```javascript
+{ 
+  "id": "ccf5ab95-99c5-485d-bb91-b65d25799fe1", 
+  "name": "Secret Tea", 
+  "numwords": 6, 
+  "timer": 20, 
+  "state": "setup" 
+}
+```
  
 * **POST /logout** - to close sessions 
 
