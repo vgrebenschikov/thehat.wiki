@@ -3,8 +3,11 @@
 * **GET /** - Root path will lead to /static/index.html 
 
 # http requests
-* **POST /games** - form submitted here, data:
+* **POST /games** 
 
+Create a new game
+
+request body:
 ```javascript
 { 
   "name": "Secret Tea", 
@@ -13,7 +16,7 @@
 }
 ```
 
-response:
+response body:
 
 ```javascript
 { 
