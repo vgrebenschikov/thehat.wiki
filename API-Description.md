@@ -4,7 +4,6 @@
 
 # http requests
 * **POST /games** - form submitted here, data:
-* **POST /games** - form submitted here, data:
 <br>
 `{ "name": "Secret Tea", "numwords": 6, "timer": 20 }`
 <br>response:
