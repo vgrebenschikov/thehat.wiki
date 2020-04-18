@@ -3,11 +3,21 @@
 * **GET /** - Root path will lead to /static/index.html 
 
 # http requests
-* **POST /login** - form submitted here, data:
+* **POST /games** - form submitted here, data:
 `{
-   "login": "login-name",
-   "password": "password"
-}` 
+  "name": "Secret Tea", 
+  "numwords": 6, 
+  "timer": 20
+}`
+response:
+`{
+  "id": "ccf5ab95-99c5-485d-bb91-b65d25799fe1",
+  "name": "Secret Tea", 
+  "numwords": 6, 
+  "timer": 20,
+  "state": "setup"
+}`
+ 
 * **POST /logout** - to close sessions 
 
 * **UPGRADE /ws** - entry-point for websocket 
