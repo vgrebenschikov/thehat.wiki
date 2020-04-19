@@ -16,3 +16,6 @@
 * **ST_PLAY** - Playing (timer runs).
 * **ST_LAST_ANSWER** - Waiting for last explanation results (time is out).
 * **ST_FINISH** - Finishing turn.
+
+# State Diagram
+![](https://github.com/vgrebenschikov/thehat/blob/master/doc/state-diagram.png)
