@@ -2,8 +2,8 @@
 * **GET /static/...** - All files under static to be served directly, like http://site.example.com/static/images/logo.png will lead to /static/images/logo.png
 * **GET /** - Root path will lead to /static/index.html 
 
-# http requests
-* **POST /games** 
+# Create Game
+**POST /games** 
 
 Create a new game
 
