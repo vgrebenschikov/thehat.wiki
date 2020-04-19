@@ -27,9 +27,24 @@ response body:
   "state": "setup" 
 }
 ```
- 
-* **POST /logout** - to close sessions 
 
+# Get Existing Game
+**GET /games/{id}** 
+
+Query existing game
+
+response body:
+
+```javascript
+{ 
+  "id": "ccf5ab95-99c5-485d-bb91-b65d25799fe1", 
+  "name": "Secret Tea", 
+  "numwords": 6, 
+  "timer": 20, 
+  "state": "play" 
+}
+```
+ 
 * **UPGRADE /ws** - entry-point for websocket 
 
 # Web-socket messages
