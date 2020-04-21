@@ -45,7 +45,7 @@ response body:
 }
 ```
  
-* **UPGRADE /ws** - entry-point for websocket 
+* **UPGRADE /ws/{id}** - entry-point for game {id} websocket 
 
 # Web-socket messages
 Legend:
