@@ -56,10 +56,10 @@ Legend:
 
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
-| name       | U → S  | {<br>  "name": "user-name"<br> }                   | Set player name<br>(move to login phase?) |
+| name       | U → S  | {<br>  "name": "user-name",<br>"avatar": "uri"<br> }                   | Set player name<br>(move to login phase?) |
 | game       | S → U  | {<br>  "id": "gameID",<br>"name": "game name",<br>"numwords": 10,<br>"timer": 20,<br>"state": "play"<br>}     | Greeting on first game connection |
 | words      | U → S  | {<br>  "words": [ "w1", "w2" ]<br>}                 | Set player words for the game |
-| prepare    | S → U  | {<br>  "players": { "nm1":0, "nm2":3, ... }<br>}  |  On any new/ready player,<br>send payers info to all  |
+| prepare    | S → U  | {<br>  "players": { "nm1":[0, "//"], "nm2":[3, "//"], ... }<br>}  |  On any new/ready player,<br>send payers info to all  |
 | play       | U → S  | { }                                       | Start Game |
 | wait       | S → U  | { }                                       | Not all players ready |
 | tour       | S → U  | { "tour": 1 }                             | Send to all on tour begin |
